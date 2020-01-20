@@ -217,4 +217,4 @@
 
 # 개정이력
 
-[2019.03.28](https://github.com/ONE-store/Legal_Privacy_books/wiki/Legal_Privacy_books_20190328)<br>
+[2017.05.31](https://github.com/ONE-store/Legal_Privacy_books/wiki/Legal_Privacy_books_20170531)<br>
